@@ -14,7 +14,7 @@ profile_icons:
 # 主要連結卡片清單
 links:
   - title: "閱讀旅程 📖"
-    image: "https://read.yeekuo.tw/assets/logo.png"
+    image: "/assets/images/vangoghmuseum-s0047V1962-800.jpg"
     url: "https://read.yeekuo.tw"
   - title: "追劇筆記 ⭐️"
     image: "https://drama.yeekuo.tw/assets/logo.png"
@@ -22,3 +22,6 @@ links:
   - title: "跑步日誌 🏃"
     image: "https://ugc.production.linktr.ee/32b85ac7-0774-47ac-af30-3507fda8fa1d_image.png?io=true&size=thumbnail-stack_v1_0"
     url: "https://run.yeekuo.tw"
+  - title: "路上跑跑 ✨"
+    image: "https://read.yeekuo.tw/assets/logo.png"
+    url: "https://marathon.yeekuo.tw"
