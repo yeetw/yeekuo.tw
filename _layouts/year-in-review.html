@@ -21,10 +21,13 @@
       margin: 0;
     }
 
-    .site-header {
-      max-width: 68rem;
-      margin-inline: auto;
-      padding: 1.5rem clamp(1.25rem, 5vw, 3rem);
+    main {
+      padding-top: 1.5rem;
+    }
+
+    .site-footer {
+      padding: 0 1.5rem 1.5rem;
+      text-align: center;
     }
 
     a {
@@ -86,9 +89,6 @@
   </style>
 </head>
 <body>
-  <header class="site-header">
-    <a href="{{ '/' | relative_url }}">yeekuo.tw</a>
-  </header>
   <main>
     <article aria-label="{{ page.subtitle | escape }}">
       <figure class="article-cover">
@@ -101,5 +101,8 @@
       </div>
     </article>
   </main>
+  <footer class="site-footer">
+    <a href="{{ '/' | relative_url }}">yeekuo.tw</a>
+  </footer>
 </body>
 </html>
