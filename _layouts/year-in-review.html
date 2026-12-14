@@ -37,27 +37,11 @@
       outline-offset: 4px;
     }
 
-    .article-header {
-      margin-inline: clamp(0.75rem, 3vw, 2rem);
-      padding: clamp(4rem, 12vw, 9rem) 1rem;
-      border-radius: 1.5rem;
-      background: #dce5d9;
-      text-align: center;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(2.5rem, 9vw, 6.75rem);
-      font-weight: 400;
-      line-height: 1.05;
-      text-wrap: balance;
-    }
-
-    .article-subtitle {
-      margin: 1.25rem 0 0;
-      color: #375749;
-      font-size: clamp(1rem, 2.5vw, 1.25rem);
-      letter-spacing: 0.12em;
+    .article-cover {
+      display: block;
+      max-width: calc(100% - 3rem);
+      height: auto;
+      margin-inline: auto;
     }
 
     .article-body {
@@ -94,11 +78,9 @@
     <a href="{{ '/' | relative_url }}">yeekuo.tw</a>
   </header>
   <main>
-    <article>
-      <header class="article-header">
-        <h1 lang="en">{{ page.title }}</h1>
-        <p class="article-subtitle">{{ page.subtitle }}</p>
-      </header>
+    <article aria-label="{{ page.subtitle | escape }}">
+      <img class="article-cover" src="{{ '/assets/images/2026review-cover.jpg' | relative_url }}"
+           width="480" height="360" alt="從窗內望出去，窗外是藍天、樹木和停車場">
       <div class="article-body">
         {{ content }}
       </div>
