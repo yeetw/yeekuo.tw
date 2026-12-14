@@ -62,7 +62,7 @@
     .article-body {
       max-width: 38rem;
       margin-inline: auto;
-      padding: 1.25rem 1.5rem clamp(2.75rem, 7vw, 5rem);
+      padding: 1.25rem 1.5rem;
       font-size: clamp(1.0625rem, 2vw, 1.1875rem);
       line-height: 1.9;
       overflow-wrap: anywhere;
@@ -76,6 +76,10 @@
 
     .article-body > :first-child {
       margin-top: 0;
+    }
+
+    .article-body > :last-child {
+      margin-bottom: 0;
     }
 
     .article-body li + li {
