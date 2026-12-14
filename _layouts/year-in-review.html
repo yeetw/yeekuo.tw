@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}｜{{ page.subtitle }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
+  <style>
+    :root {
+      color-scheme: light;
+      background: #f7f6ef;
+      color: #25352d;
+      font-family: Huninn, "PingFang TC", "Microsoft JhengHei", sans-serif;
+    }
+
+    body {
+      margin: 0;
+    }
+
+    .site-header {
+      max-width: 68rem;
+      margin-inline: auto;
+      padding: 1.5rem clamp(1.25rem, 5vw, 3rem);
+    }
+
+    a {
+      color: #375749;
+      text-underline-offset: 0.22em;
+    }
+
+    a:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 4px;
+    }
+
+    .article-header {
+      margin-inline: clamp(0.75rem, 3vw, 2rem);
+      padding: clamp(4rem, 12vw, 9rem) 1rem;
+      border-radius: 1.5rem;
+      background: #dce5d9;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.5rem, 9vw, 6.75rem);
+      font-weight: 400;
+      line-height: 1.05;
+      text-wrap: balance;
+    }
+
+    .article-subtitle {
+      margin: 1.25rem 0 0;
+      color: #375749;
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      letter-spacing: 0.12em;
+    }
+
+    .article-body {
+      max-width: 38rem;
+      margin-inline: auto;
+      padding: clamp(2.75rem, 7vw, 5rem) 1.5rem;
+      font-size: clamp(1.0625rem, 2vw, 1.1875rem);
+      line-height: 1.9;
+      overflow-wrap: anywhere;
+    }
+
+    .article-body h2 {
+      margin: 2em 0 0.6em;
+      font-size: 1.45em;
+      line-height: 1.4;
+    }
+
+    .article-body > :first-child {
+      margin-top: 0;
+    }
+
+    .article-body li + li {
+      margin-top: 0.5em;
+    }
+
+    .article-body img {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="{{ '/' | relative_url }}">yeekuo.tw</a>
+  </header>
+  <main>
+    <article>
+      <header class="article-header">
+        <h1 lang="en">{{ page.title }}</h1>
+        <p class="article-subtitle">{{ page.subtitle }}</p>
+      </header>
+      <div class="article-body">
+        {{ content }}
+      </div>
+    </article>
+  </main>
+</body>
+</html>
