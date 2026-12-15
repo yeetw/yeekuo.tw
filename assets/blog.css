@@ -1,0 +1,128 @@
+:root {
+  background: #fdfdfd;
+  color: #303030;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+.blog-avatar {
+  display: block;
+  width: 90px;
+  height: 90px;
+  margin: 16px auto 36px;
+  border-radius: 50%;
+}
+
+.blog-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+  object-position: center 68%;
+  box-shadow: 0 1px 4px #0002;
+}
+
+.blog-main {
+  width: min(500px, calc(100% - 44px));
+  margin-inline: auto;
+  padding-bottom: 3rem;
+}
+
+.blog-year + .blog-year {
+  margin-top: 2rem;
+}
+
+.blog-year h2,
+.blog-main time {
+  font-family: "SFMono-Regular", Consolas, monospace;
+}
+
+.blog-year h2 {
+  margin: 0 0 20px;
+  font-size: 22px;
+}
+
+.blog-post-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.blog-post-list a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 10px;
+  color: #161616;
+  text-decoration: none;
+}
+
+.blog-post-list a:hover span,
+.blog-post-list a:focus-visible span {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.blog-post-list time {
+  color: #707070;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.blog-post-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.blog-post-header h1 {
+  margin: 0 0 0.8em;
+  font-size: clamp(20px, 5vw, 26px);
+}
+
+.blog-post-header time {
+  color: #585858;
+}
+
+.blog-post-body {
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+.blog-post-body h2 {
+  margin-top: 1.75em;
+  font-size: 1.25em;
+  line-height: 1.5;
+}
+
+.blog-post-body .article-cover {
+  max-width: 480px;
+  margin: 0 auto 1.5rem;
+}
+
+.blog-post-body img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.blog-post-body figcaption {
+  margin-top: 0.4rem;
+  color: #585858;
+  font-size: 0.875em;
+  text-align: center;
+}
+
+.blog-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

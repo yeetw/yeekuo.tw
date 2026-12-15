@@ -1,5 +1,10 @@
 url: https://yeekuo.tw
 permalink: /:title/
 
+collections:
+  blog:
+    output: true
+    permalink: /blog/:name/
+
 plugins:
   - jekyll-redirect-from

@@ -13,6 +13,9 @@ profile_icons:
 
 # 主要連結卡片清單
 links:
+  - title: "Blog ✍️"
+    image: "/assets/images/blog-avatar.jpg"
+    url: "https://yeekuo.tw/blog/"
   - title: "閱讀旅程 📖"
     image: "/assets/images/vangoghmuseum-s0024V1962-800.jpg"
     url: "https://read.yeekuo.tw"
