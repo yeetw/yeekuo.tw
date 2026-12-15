@@ -122,8 +122,9 @@ body {
 }
 
 .blog-footer {
-  display: grid;
-  justify-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   gap: 12px;
   margin-top: auto;
   padding: 0 22px 24px;
@@ -164,8 +165,6 @@ body {
 .blog-footer-mail {
   width: 44px;
   padding-inline: 0;
-  font-size: 2rem;
-  line-height: 1;
 }
 
 .blog-footer-support span {
