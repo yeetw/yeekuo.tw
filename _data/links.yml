@@ -14,7 +14,7 @@ profile_icons:
 # 主要連結卡片清單
 links:
   - title: "Blog ✍️"
-    image: "/assets/images/blog-moonlight.jpg"
+    image: "/assets/images/vangoghmuseum-s0031V1962-800.jpg"
     url: "https://blog.yeekuo.tw/"
   - title: "閱讀旅程 📖"
     image: "/assets/images/vangoghmuseum-s0024V1962-800.jpg"
@@ -29,5 +29,5 @@ links:
     image: "/assets/images/vangoghmuseum-s0034V1962-800.jpg"
     url: "https://marathon.yeekuo.tw"
   - title: "皮克敏飾品🍄‍🟫"
-    image: "/assets/images/vangoghmuseum-s0031V1962-800.jpg"
+    image: "/assets/images/blog-moonlight.jpg"
     url: "https://pikmin.yeekuo.tw"
