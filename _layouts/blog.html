@@ -18,12 +18,18 @@
     {{ content }}
   </main>
   <footer class="blog-footer">
-    <a class="blog-footer-link blog-footer-mail" href="mailto:yee@yeekuo.tw" aria-label="寄信給 yee@yeekuo.tw">
-      <span aria-hidden="true">✉︎</span>
-    </a>
-    <a class="blog-footer-link blog-footer-support" href="https://buymeacoffee.com/yeetw" lang="en">
-      <span aria-hidden="true">♥</span> Support Me
-    </a>
+    <div class="blog-footer-actions">
+      <a class="blog-footer-link blog-footer-mail" href="mailto:yee@yeekuo.tw" aria-label="寄信給 yee@yeekuo.tw">
+        <span aria-hidden="true">✉︎</span>
+      </a>
+      <a class="blog-footer-link blog-footer-support" href="https://buymeacoffee.com/yeetw" lang="en">
+        <span aria-hidden="true">♥</span> Support Me
+      </a>
+    </div>
+    {% if page.collection == "blog" %}
+      {% include blog-post-navigation.html %}
+    {% endif %}
+    <p class="blog-copyright">© {{ site.time | date: '%Y' }} yee</p>
   </footer>
 </body>
 </html>
