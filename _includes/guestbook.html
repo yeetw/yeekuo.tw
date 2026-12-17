@@ -1,0 +1,18 @@
+<section class="guestbook" aria-labelledby="guestbook-title" data-endpoint="{{ site.data.guestbook.endpoint | escape }}">
+  <h2 id="guestbook-title">留言板</h2>
+  <form id="guestbook-form">
+    <p id="guestbook-info">免登入，留言會在審核後公開。</p>
+    <label for="guestbook-name">暱稱（選填）</label>
+    <input id="guestbook-name" name="name" maxlength="40">
+    <label for="guestbook-message">留言</label>
+    <textarea id="guestbook-message" name="message" rows="4" maxlength="1000" required></textarea>
+    <div class="cf-turnstile" data-sitekey="{{ site.data.guestbook.turnstile_site_key | escape }}"
+         data-action="guestbook" data-language="zh-tw" data-size="flexible"></div>
+    <button type="submit" disabled>送出留言</button>
+    <p id="guestbook-status" role="status"></p>
+    <noscript><p>請啟用 JavaScript 後再留言。</p></noscript>
+  </form>
+  <p id="guestbook-list-status" role="status">正在載入留言…</p>
+  <ul id="guestbook-list" aria-label="已公開留言"></ul>
+  <button id="guestbook-more" type="button" hidden>載入更多留言</button>
+</section>

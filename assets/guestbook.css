@@ -1,0 +1,79 @@
+.guestbook {
+  max-width: 38rem;
+  margin: 0 auto 1.5rem;
+  padding: 0 1.5rem;
+  line-height: 1.6;
+}
+
+.guestbook h2 {
+  margin: 0 0 0.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #c3d0c4;
+}
+
+.guestbook form {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.guestbook form p {
+  margin: 0;
+}
+
+.guestbook input,
+.guestbook textarea,
+.guestbook button {
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #75857b;
+  border-radius: 0.4rem;
+  background: #fffdfa;
+  color: inherit;
+  font: inherit;
+}
+
+.guestbook textarea {
+  resize: vertical;
+}
+
+.guestbook button {
+  justify-self: start;
+  border-color: #375749;
+  background: #375749;
+  color: #fffdfa;
+  cursor: pointer;
+}
+
+.guestbook button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.guestbook :is(input, textarea, button):focus-visible {
+  outline: 2px solid #375749;
+  outline-offset: 2px;
+}
+
+#guestbook-list {
+  margin: 0 0 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+#guestbook-list li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #c3d0c4;
+  overflow-wrap: anywhere;
+}
+
+#guestbook-list time {
+  display: block;
+  color: #375749;
+  font-size: 0.875rem;
+}
+
+#guestbook-list p {
+  margin: 0.25rem 0 0;
+  white-space: pre-wrap;
+}

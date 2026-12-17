@@ -8,3 +8,7 @@ collections:
 
 plugins:
   - jekyll-redirect-from
+
+exclude:
+  - supabase
+  - tests

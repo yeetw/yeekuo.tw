@@ -1,1 +1,5 @@
 _site/
+/supabase/.temp/
+/supabase/.branches/
+.env
+.env.*

@@ -94,6 +94,11 @@
       height: auto;
     }
   </style>
+  {% if site.data.guestbook.endpoint != empty and site.data.guestbook.turnstile_site_key != empty %}
+    <link rel="stylesheet" href="{{ '/assets/guestbook.css' | relative_url }}">
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+    <script src="{{ '/assets/guestbook.js' | relative_url }}" defer></script>
+  {% endif %}
 </head>
 <body>
   <main>
@@ -103,6 +108,9 @@
         {{ content }}
       </div>
     </article>
+    {% if site.data.guestbook.endpoint != empty and site.data.guestbook.turnstile_site_key != empty %}
+      {% include guestbook.html %}
+    {% endif %}
   </main>
   <footer class="site-footer">
     <a href="{{ '/' | relative_url }}">yeekuo.tw</a>
