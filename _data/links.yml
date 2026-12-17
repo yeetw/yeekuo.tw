@@ -1,6 +1,7 @@
 title: "生活的風景"
 
-logo: "https://ugc.production.linktr.ee/1020d8bb-5148-45e6-b554-04ed717764a1_vangoghmuseum-s0025V1962-800.jpeg?io=true&size=avatar-v3_0"
+# National Gallery of Art, Washington · https://www.nga.gov/artworks/free-images-and-open-access
+logo: "/assets/images/home/parliament.webp"
 
 # from https://fontawesome.com/icons
 profile_icons:
@@ -14,20 +15,20 @@ profile_icons:
 # 主要連結卡片清單
 links:
   - title: "Blog ✍️"
-    image: "/assets/images/vangoghmuseum-s0031V1962-800.jpg"
+    image: "/assets/images/home/white-roses.webp"
     url: "https://blog.yeekuo.tw/"
   - title: "閱讀旅程 📖"
-    image: "/assets/images/vangoghmuseum-s0024V1962-800.jpg"
+    image: "/assets/images/home/willows.webp"
     url: "https://read.yeekuo.tw"
   - title: "追劇筆記 ⭐️"
-    image: "/assets/images/vangoghmuseum-s0047V1962-800.jpg"
+    image: "/assets/images/home/flower-beds.webp"
     url: "https://drama.yeekuo.tw"
   - title: "跑步日誌 🏃"
-    image: "/assets/images/vangoghmuseum-d0420V1962-800-2.jpg"
+    image: "/assets/images/home/green-fields.webp"
     url: "https://run.yeekuo.tw"
   - title: "路上跑跑 ✨"
-    image: "/assets/images/vangoghmuseum-s0034V1962-800.jpg"
+    image: "/assets/images/home/riverside.webp"
     url: "https://marathon.yeekuo.tw"
   - title: "皮克敏飾品🍄‍🟫"
-    image: "/assets/images/blog-moonlight.jpg"
+    image: "/assets/images/home/dahlias.webp"
     url: "https://pikmin.yeekuo.tw"
