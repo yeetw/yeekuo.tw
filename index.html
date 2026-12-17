@@ -143,8 +143,13 @@
       top: 50%;
       width: 48px;
       height: 48px;
-      object-fit: contain;
+      object-fit: cover;
       transform: translateY(-50%);
+    }
+
+    /* 保留《夏日風景》左側的樹和人影。 */
+    .link-card__image[src$="/summer.webp"] {
+      object-position: 12% center;
     }
 
     .link-card__title {
